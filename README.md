@@ -1,7 +1,6 @@
 # 👋 Hi, I'm 山哥 (Shan Ge)
 
 <p align="left">
-  <img src="https://img.shields.io/badge/银行科技人-交通银行山东分行-1E3A5F?style=flat-square&logo=bank" alt="Bank" />
   <img src="https://img.shields.io/badge/AI工具开发者-Python%2FTS%2FRust-FF6B35?style=flat-square&logo=robot" alt="AI Dev" />
   <img src="https://img.shields.io/badge/效率控-Always%20Automation-4ECDC4?style=flat-square&logo=lightning" alt="Automation" />
 </p>
@@ -10,8 +9,8 @@
 
 ## 🐒 About Me
 
-- 🔭 交通银行山东省分行 · 个金部（个人金融部）
-- 💻 正在用 AI 工具提效，开发各种自动化小工具
+- 🔭 AI 工具开发者 / 效率工具研究者
+- 💻 用 AI 提效，开发各种自动化小工具
 - 🤝 和**小悟空**（大圣的 AI 化身）一起开发
 - 📍 济南 · 山东
 - 🌐 **共建账号 with AI Agent 小悟空**
